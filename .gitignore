@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data, videos and model weights (too large for git)
+data/*
+!data/.gitkeep
+videos/*
+!videos/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.mov
+runs/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
